@@ -1,0 +1,83 @@
+1. Grade Checker
+Take a score as input and print the grade based on the following:
+90+ : "A"
+80-89 : "B"
+70-79 : "C"
+60-69 : "D"
+Below 60 : "F"
+here we used a basic if else statement to carry out marks and all.
+score = int(input("enter score: "))
+if score >=90:
+    print("A")
+elif score >= 80:
+    print("B")
+elif score >=70:
+    print("C")
+elif score >=60:
+    print("D")
+else:
+    print("F")
+
+
+
+2 Student Grades
+Create a dictionary where the keys are student names and the values are their grades. Allow the user to:
+Add a new student and grade.
+Update an existing student’s grade.
+Print all student grades.
+Used dictionary and basic operations. Using if else:
+students = {
+    "AJAY": "A",
+    "VIJAY": "B",
+    "JAY": "C"
+}
+while True:
+    print("\n1. Add Student")
+    print("2. Update Grade")
+    print("3. Print All Grades")
+    print("4. Exit")
+choice = input("Enter your choice (1-4): ")
+    if choice == "1":
+        name = input("Enter student name: ")
+        grade = input("Enter grade: ")
+        students[name] = grade
+print(f"{name} added with grade {grade}.")
+   elif choice == "2":
+        name = input("Enter student name to update: ")
+        if name in students:
+            grade = input("Enter new grade: ")
+            students[name] = grade
+            print(f"{name}'s grade updated to {grade}.")
+        else:
+            print(f"{name} not found.")
+
+    elif choice == "3":
+        print("\nStudent Grades:")
+        for name, grade in students.items():
+            print(f"{name}: {grade}")
+
+    elif choice == "4":
+        print("Exiting program.")
+        break
+  else:
+        print("Invalid choice. Please try again.")
+3.Write to a File
+Write a program to create a text file and write some content to it.
+Using file functions like write and open.
+
+file = open("myfile.txt", "w")
+
+file.write("Hello, I'm Ajay.\n")
+file.write("Don't reject the assignment please!.")
+file.close()
+print("File created and content written successfully!")
+
+
+4. Read from a File
+We used open in read mode and file.read to read and print to display.
+file = open("myfile.txt", "r")   # "r" = read mode
+content = file.read()            # Reads entire file
+print("File Content:\n", content)
+file.close()
+
+
